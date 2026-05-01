@@ -1,0 +1,941 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>Ryan Johnson — Senior Engineer & Engineering Leader</title>
+<meta name="description" content="Senior full-stack engineer and engineering leader with 20+ years building production web applications." />
+
+<link rel="preload" href="fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="fonts/jetbrains-mono-latin.woff2" as="font" type="font/woff2" crossorigin />
+
+<style>
+  /* ---------- @font-face (self-hosted, latin + latin-ext, variable axis) ---------- */
+  @font-face {
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 100 900;
+    font-display: swap;
+    src: url('fonts/inter-latin.woff2') format('woff2');
+    unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+  }
+  @font-face {
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 100 900;
+    font-display: swap;
+    src: url('fonts/inter-latin-ext.woff2') format('woff2');
+    unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+  }
+  @font-face {
+    font-family: 'JetBrains Mono';
+    font-style: normal;
+    font-weight: 100 800;
+    font-display: swap;
+    src: url('fonts/jetbrains-mono-latin.woff2') format('woff2');
+    unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+  }
+  @font-face {
+    font-family: 'JetBrains Mono';
+    font-style: normal;
+    font-weight: 100 800;
+    font-display: swap;
+    src: url('fonts/jetbrains-mono-latin-ext.woff2') format('woff2');
+    unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+  }
+  @font-face {
+    font-family: 'Source Serif 4';
+    font-style: normal;
+    font-weight: 200 900;
+    font-display: swap;
+    src: url('fonts/source-serif-latin.woff2') format('woff2');
+    unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+  }
+  @font-face {
+    font-family: 'Source Serif 4';
+    font-style: normal;
+    font-weight: 200 900;
+    font-display: swap;
+    src: url('fonts/source-serif-latin-ext.woff2') format('woff2');
+    unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+  }
+  @font-face {
+    font-family: 'Source Serif 4';
+    font-style: italic;
+    font-weight: 200 900;
+    font-display: swap;
+    src: url('fonts/source-serif-italic-latin.woff2') format('woff2');
+    unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+  }
+  @font-face {
+    font-family: 'Source Serif 4';
+    font-style: italic;
+    font-weight: 200 900;
+    font-display: swap;
+    src: url('fonts/source-serif-italic-latin-ext.woff2') format('woff2');
+    unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+  }
+
+  /* ---------- Tokens ---------- */
+  :root {
+    --paper: oklch(0.985 0.004 85);
+    --paper-2: oklch(0.965 0.006 85);
+    --ink: oklch(0.22 0.025 255);
+    --ink-2: oklch(0.42 0.02 255);
+    --ink-3: oklch(0.56 0.015 255);
+    --rule: oklch(0.88 0.01 255);
+    --accent: oklch(0.42 0.13 255);    /* deep ink blue */
+    --accent-soft: oklch(0.42 0.13 255 / 0.10);
+    --mark: oklch(0.92 0.04 90);
+
+    --mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+    --sans: "Inter", ui-sans-serif, system-ui, -apple-system, sans-serif;
+    --serif: "Source Serif 4", ui-serif, Georgia, serif;
+
+    --display: var(--mono);
+    --body: var(--sans);
+    --quote: var(--serif);
+
+    --maxw: 1040px;
+    --gap: clamp(20px, 3vw, 40px);
+  }
+
+  html[data-theme="dark"] {
+    --paper: oklch(0.16 0.012 255);
+    --paper-2: oklch(0.20 0.014 255);
+    --ink: oklch(0.95 0.005 85);
+    --ink-2: oklch(0.78 0.01 255);
+    --ink-3: oklch(0.62 0.012 255);
+    --rule: oklch(0.30 0.015 255);
+    --accent: oklch(0.78 0.14 245);
+    --accent-soft: oklch(0.78 0.14 245 / 0.14);
+    --mark: oklch(0.32 0.06 90);
+  }
+
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  html { background: var(--paper); }
+  body {
+    font-family: var(--body);
+    color: var(--ink);
+    background: var(--paper);
+    line-height: 1.55;
+    font-size: 16px;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+    font-feature-settings: "ss01", "cv11";
+  }
+
+  ::selection { background: var(--accent); color: var(--paper); }
+
+  a { color: var(--accent); text-decoration: none; border-bottom: 1px solid color-mix(in oklab, var(--accent) 35%, transparent); transition: border-color .15s, color .15s; }
+  a:hover { border-bottom-color: var(--accent); }
+
+  /* ---------- Layout ---------- */
+  .page {
+    max-width: var(--maxw);
+    margin: 0 auto;
+    padding: clamp(28px, 5vw, 72px) clamp(20px, 5vw, 56px) 96px;
+  }
+
+  /* ---------- Topbar (terminal chrome) ---------- */
+  .topbar {
+    font-family: var(--mono);
+    font-size: 11.5px;
+    color: var(--ink-3);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 10px 0 26px;
+    border-bottom: 1px solid var(--rule);
+    margin-bottom: clamp(28px, 5vw, 56px);
+  }
+  .topbar .left { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; }
+  .topbar .dot {
+    width: 9px; height: 9px; border-radius: 50%;
+    background: var(--accent);
+    box-shadow: 0 0 0 0 color-mix(in oklab, var(--accent) 50%, transparent);
+    animation: pulse 2.4s ease-out infinite;
+  }
+  @keyframes pulse {
+    0% { box-shadow: 0 0 0 0 color-mix(in oklab, var(--accent) 60%, transparent); }
+    70% { box-shadow: 0 0 0 8px color-mix(in oklab, var(--accent) 0%, transparent); }
+    100% { box-shadow: 0 0 0 0 color-mix(in oklab, var(--accent) 0%, transparent); }
+  }
+  .topbar .meta { letter-spacing: .04em; text-transform: uppercase; font-size: 10.5px; }
+  .topbar .right { display: flex; align-items: center; gap: 14px; }
+  .topbar code { color: var(--ink-2); }
+  .topbar .theme-toggle {
+    appearance: none;
+    background: transparent;
+    border: 1px solid var(--rule);
+    color: var(--ink-2);
+    font-family: var(--mono);
+    font-size: 11px;
+    padding: 4px 9px 4px 7px;
+    border-radius: 999px;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    line-height: 1;
+    transition: border-color .15s, color .15s, background .15s;
+  }
+  .topbar .theme-toggle:hover { border-color: var(--accent); color: var(--accent); }
+  .topbar .theme-toggle svg { display: block; }
+  .topbar .theme-toggle-label { letter-spacing: .04em; text-transform: lowercase; }
+
+  /* Theme-toggle icon swap (sun shows in dark mode, moon shows in light mode) */
+  .theme-toggle .ico-sun { display: none; }
+  html[data-theme="dark"] .theme-toggle .ico-sun { display: block; }
+  html[data-theme="dark"] .theme-toggle .ico-moon { display: none; }
+
+  /* ---------- Header ---------- */
+  header.hero {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: clamp(20px, 4vw, 56px);
+    align-items: end;
+    padding-bottom: clamp(28px, 5vw, 48px);
+    border-bottom: 1px solid var(--rule);
+  }
+  .name-block .role-chip {
+    display: inline-flex; align-items: center; gap: 8px;
+    font-family: var(--mono);
+    font-size: 12px;
+    color: var(--ink-2);
+    padding: 5px 10px;
+    border: 1px solid var(--rule);
+    border-radius: 999px;
+    background: var(--paper-2);
+    margin-bottom: 18px;
+  }
+  .role-chip .sq { width: 7px; height: 7px; background: var(--accent); border-radius: 1px; }
+
+  h1.name {
+    font-family: var(--display);
+    font-weight: 600;
+    font-size: clamp(40px, 7.6vw, 92px);
+    line-height: 0.96;
+    letter-spacing: -0.02em;
+    margin: 0 0 18px;
+    color: var(--ink);
+  }
+  h1.name .caret {
+    display: inline-block;
+    width: 0.55ch;
+    background: var(--accent);
+    color: transparent;
+    margin-left: 0.05ch;
+    vertical-align: -0.04em;
+    animation: blink 1.05s steps(1) infinite;
+  }
+  h1.name .caret.stopped { animation: none; opacity: 1; }
+  @keyframes blink { 50% { opacity: 0; } }
+
+  .tagline {
+    font-family: var(--mono);
+    font-size: clamp(13px, 1.6vw, 15px);
+    color: var(--ink-2);
+    line-height: 1.55;
+    max-width: 52ch;
+  }
+  .tagline .k { color: var(--accent); }
+
+  .contact {
+    font-family: var(--mono);
+    font-size: 13px;
+    line-height: 1.9;
+    color: var(--ink-2);
+    display: grid;
+    gap: 2px;
+    align-self: end;
+    font-style: normal;
+  }
+  .contact .row { display: grid; grid-template-columns: 86px 1fr; gap: 12px; }
+  .contact .label { color: var(--ink-3); }
+  .contact a { color: var(--ink); border-bottom-color: var(--rule); }
+  .contact a:hover { color: var(--accent); border-bottom-color: var(--accent); }
+
+  /* ---------- Section frame ---------- */
+  section.sec {
+    padding: clamp(36px, 6vw, 64px) 0;
+    border-bottom: 1px solid var(--rule);
+  }
+  section.sec:last-of-type { border-bottom: 0; }
+  .sec-head {
+    display: grid;
+    grid-template-columns: 220px 1fr;
+    gap: clamp(20px, 4vw, 56px);
+    margin-bottom: clamp(20px, 3vw, 32px);
+    align-items: baseline;
+  }
+  .sec-head .num {
+    font-family: var(--mono);
+    font-size: 11.5px;
+    color: var(--ink-3);
+    letter-spacing: .08em;
+    text-transform: uppercase;
+  }
+  .sec-head h2 {
+    font-family: var(--display);
+    font-weight: 600;
+    font-size: clamp(20px, 2.4vw, 26px);
+    line-height: 1.1;
+    letter-spacing: -0.01em;
+    margin: 0;
+    color: var(--ink);
+  }
+
+  /* ---------- Summary pull-quote ---------- */
+  .summary {
+    font-family: var(--quote);
+    font-size: clamp(22px, 3.1vw, 36px);
+    line-height: 1.28;
+    letter-spacing: -0.012em;
+    color: var(--ink);
+    max-width: 24ch;
+    text-wrap: pretty;
+    font-weight: 400;
+  }
+  .summary-wrap { display: grid; grid-template-columns: 220px 1fr; gap: clamp(20px, 4vw, 56px); align-items: start; }
+  .summary-meta {
+    font-family: var(--mono);
+    font-size: 11.5px;
+    color: var(--ink-3);
+    letter-spacing: .04em;
+  }
+  .summary .accent { color: var(--accent); }
+  .summary em { font-style: italic; color: var(--ink-2); }
+  .summary .em { background: linear-gradient(transparent 62%, var(--accent-soft) 62%); padding: 0 2px; }
+
+  /* ---------- Skills ---------- */
+  .skills { display: grid; gap: 10px; }
+  .skill-row {
+    display: grid;
+    grid-template-columns: 220px 1fr;
+    gap: clamp(20px, 4vw, 56px);
+    padding: 10px 0;
+    border-top: 1px dashed var(--rule);
+    align-items: baseline;
+  }
+  .skill-row:first-child { border-top: 0; padding-top: 0; }
+  .skill-row .cat {
+    font-family: var(--mono);
+    font-size: 12px;
+    color: var(--ink-3);
+    letter-spacing: .02em;
+  }
+  .skill-row .cat::before { content: "// "; color: var(--ink-3); opacity: .55; }
+  .tags { display: flex; flex-wrap: wrap; gap: 6px 6px; }
+  .tag {
+    font-family: var(--mono);
+    font-size: 12.5px;
+    color: var(--ink);
+    background: var(--paper-2);
+    border: 1px solid var(--rule);
+    padding: 4px 8px;
+    border-radius: 5px;
+    line-height: 1.3;
+    white-space: nowrap;
+    transition: border-color .15s, color .15s, background .15s;
+  }
+  .tag:hover { border-color: var(--accent); color: var(--accent); }
+  .tag .dot { color: var(--ink-3); margin: 0 4px; }
+
+  /* ---------- Experience ---------- */
+  .roles { display: grid; gap: clamp(28px, 4vw, 44px); }
+  .role { display: grid; grid-template-columns: 220px 1fr; gap: clamp(20px, 4vw, 56px); align-items: start; }
+  .role .meta {
+    font-family: var(--mono);
+    font-size: 12px;
+    color: var(--ink-3);
+    line-height: 1.55;
+    position: sticky;
+    top: 24px;
+  }
+  .role .meta .dates { color: var(--ink); display: block; margin-bottom: 4px; font-weight: 500; }
+  .role .meta .loc { display: block; }
+  .role .meta .note { display: block; margin-top: 6px; color: var(--ink-3); font-style: italic; }
+
+  .role h3 {
+    font-family: var(--display);
+    font-weight: 600;
+    font-size: clamp(18px, 2vw, 22px);
+    letter-spacing: -0.01em;
+    margin: 0 0 4px;
+    color: var(--ink);
+  }
+  .role .title-line {
+    font-family: var(--mono);
+    font-size: 13px;
+    color: var(--ink-2);
+    margin-bottom: 14px;
+  }
+  .role .title-line .arrow { color: var(--ink-3); margin: 0 6px; }
+  .role .title-line .dates-inline { color: var(--ink-3); }
+  .role .lede {
+    font-size: 15.5px;
+    color: var(--ink-2);
+    margin: 0 0 16px;
+    max-width: 62ch;
+    text-wrap: pretty;
+  }
+  .role ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 12px; }
+  .role li {
+    position: relative;
+    padding-left: 22px;
+    font-size: 15.25px;
+    color: var(--ink);
+    line-height: 1.55;
+    max-width: 70ch;
+    text-wrap: pretty;
+  }
+  .role li::before {
+    content: "→";
+    position: absolute;
+    left: 0;
+    top: 0;
+    font-family: var(--mono);
+    color: var(--accent);
+    font-weight: 500;
+  }
+  .role li b, .role li strong { color: var(--ink); font-weight: 600; }
+  .role li code, .lede code, .summary code {
+    font-family: var(--mono);
+    font-size: 0.92em;
+    background: var(--paper-2);
+    padding: 1px 5px;
+    border-radius: 4px;
+    border: 1px solid var(--rule);
+  }
+
+  /* ---------- Earlier experience ---------- */
+  .earlier { display: grid; grid-template-columns: 220px 1fr; gap: clamp(20px, 4vw, 56px); align-items: start; }
+  .earlier .meta {
+    font-family: var(--mono);
+    font-size: 12px;
+    color: var(--ink-3);
+  }
+  .earlier .meta .dates { color: var(--ink); font-weight: 500; display: block; margin-bottom: 4px; }
+  .earlier .summary-text {
+    font-size: 15.5px;
+    color: var(--ink-2);
+    margin: 0 0 18px;
+    max-width: 70ch;
+    text-wrap: pretty;
+  }
+  .clients { display: grid; grid-template-columns: 1fr; gap: 0; max-width: 720px; }
+  .client {
+    font-family: var(--mono);
+    font-size: 13px;
+    color: var(--ink);
+    display: grid;
+    grid-template-columns: 200px 1fr;
+    gap: 16px;
+    align-items: baseline;
+    padding: 8px 0;
+    border-top: 1px dashed var(--rule);
+  }
+  .client:first-child { border-top: 1px solid var(--rule); }
+  .client .nm { color: var(--ink); }
+  .client .rl { color: var(--ink-3); font-size: 12px; letter-spacing: .01em; }
+
+  .earlier-block { margin-top: 22px; }
+  .earlier-block:first-of-type { margin-top: 4px; }
+  .earlier-block-label {
+    font-family: var(--mono);
+    font-size: 11.5px;
+    color: var(--ink-3);
+    letter-spacing: .02em;
+    margin-bottom: 8px;
+  }
+  .client-tags { display: flex; flex-wrap: wrap; gap: 6px; max-width: 720px; }
+
+  /* ---------- Education / Teaching ---------- */
+  .stack { display: grid; gap: 14px; }
+  .item {
+    display: grid;
+    grid-template-columns: 220px 1fr;
+    gap: clamp(20px, 4vw, 56px);
+    align-items: baseline;
+    padding: 8px 0;
+    border-top: 1px dashed var(--rule);
+  }
+  .item:first-child { border-top: 0; padding-top: 0; }
+  .item .meta { font-family: var(--mono); font-size: 12px; color: var(--ink-3); }
+  .item h4 { margin: 0 0 2px; font-family: var(--display); font-size: 16.5px; font-weight: 600; color: var(--ink); letter-spacing: -0.005em; }
+  .item p { margin: 0; font-size: 14.5px; color: var(--ink-2); }
+
+  /* ---------- Footer ---------- */
+  footer.foot {
+    margin-top: clamp(36px, 5vw, 56px);
+    padding-top: 24px;
+    border-top: 1px solid var(--rule);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    flex-wrap: wrap;
+    font-family: var(--mono);
+    font-size: 11.5px;
+    color: var(--ink-3);
+  }
+  .foot button.print {
+    appearance: none;
+    background: transparent;
+    border: 1px solid var(--rule);
+    color: var(--ink-2);
+    font-family: var(--mono);
+    font-size: 11.5px;
+    padding: 6px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: border-color .15s, color .15s;
+  }
+  .foot button.print:hover { border-color: var(--accent); color: var(--accent); }
+  .foot a { color: var(--ink-2); border-bottom-color: var(--rule); }
+  .foot a:hover { color: var(--accent); border-bottom-color: var(--accent); }
+
+  /* ---------- Reveals ---------- */
+  /* Fail-open: hide only after the script confirms it's running. */
+  html.js-on .reveal {
+    opacity: 0;
+    transform: translateY(10px);
+    transition: opacity .7s cubic-bezier(.2,.7,.2,1), transform .7s cubic-bezier(.2,.7,.2,1);
+  }
+  html.js-on .reveal.in { opacity: 1; transform: none; }
+  @media (prefers-reduced-motion: reduce) {
+    html.js-on .reveal { opacity: 1; transform: none; transition: none; }
+    .topbar .dot, h1.name .caret { animation: none; }
+  }
+
+  /* ---------- Mobile ---------- */
+  @media (max-width: 760px) {
+    body { font-size: 15.5px; }
+    .topbar { font-size: 10.5px; }
+    .topbar .meta { display: none; }
+    .topbar .theme-toggle-label { display: none; }
+    .topbar .theme-toggle { padding: 4px 6px; }
+    header.hero { grid-template-columns: 1fr; gap: 28px; align-items: start; }
+    .summary-wrap, .skill-row, .role, .earlier, .item, .sec-head {
+      grid-template-columns: 1fr; gap: 12px;
+    }
+    .role .meta { position: static; }
+    .sec-head { margin-bottom: 18px; }
+    .sec-head .num { letter-spacing: .04em; }
+    .summary { font-size: 24px; max-width: none; }
+    h1.name { font-size: clamp(44px, 13vw, 68px); }
+    .contact .row { grid-template-columns: 72px 1fr; }
+    .clients { grid-template-columns: 1fr; }
+  }
+
+  /* ---------- Print: single-page Letter ---------- */
+  @page { size: letter; margin: 0.4in 0.45in 0.35in 0.45in; }
+
+  @media print {
+    :root {
+      --paper: #ffffff;
+      --paper-2: #ffffff;
+      --ink: #111418;
+      --ink-2: #2a2f36;
+      --ink-3: #5a6068;
+      --rule: #d0d3d8;
+      --accent: #1a3a8a;
+      --accent-soft: #e6ecf7;
+    }
+    html, body { background: #fff !important; color: var(--ink) !important; }
+    body { font-size: 8.4pt; line-height: 1.3; }
+
+    .page { max-width: none; margin: 0; padding: 0; }
+    .topbar, .foot { display: none !important; }
+    .reveal { opacity: 1 !important; transform: none !important; transition: none !important; }
+
+    /* Hide summary section per spec — its line lives at bottom */
+    section#summary { display: none !important; }
+
+    /* Header — compact band */
+    header.hero {
+      grid-template-columns: 1.5fr 1fr;
+      gap: 14pt;
+      padding-bottom: 5pt;
+      margin-bottom: 7pt;
+      align-items: end;
+      border-bottom: 0.5pt solid var(--rule);
+    }
+    .name-block .role-chip { display: none; }
+    h1.name { font-size: 22pt; line-height: 1; margin: 0 0 3pt; letter-spacing: -0.01em; white-space: nowrap; }
+    h1.name br { display: none; }
+    h1.name .caret { display: none; }
+    .tagline { font-size: 8pt; line-height: 1.32; max-width: none; }
+    .tagline .k { display: none; }
+    .tagline .k-line { display: none; }
+    .contact { font-size: 7.5pt; line-height: 1.4; gap: 0; }
+    .contact .row { grid-template-columns: 48pt 1fr; gap: 6pt; }
+
+    /* Section frame — tight but with breathing room */
+    section.sec { padding: 16pt 0 11pt; border-bottom: 0.4pt solid var(--rule); break-inside: avoid; }
+    section.sec:last-of-type { border-bottom: 0; }
+    .sec-head { display: block; margin-bottom: 11pt; }
+    .sec-head .num { display: none; }
+    .sec-head h2 { font-size: 11pt; font-weight: 600; line-height: 1.1; margin: 0; }
+
+    /* Skills — no meta column in print */
+    .skills { gap: 0; }
+    .skill-row { grid-template-columns: 90pt 1fr; gap: 10pt; padding: 5pt 0; border-top: 0.3pt dashed var(--rule); align-items: baseline; }
+    .skill-row .cat { font-size: 7.25pt; white-space: nowrap; }
+    .tags { gap: 3pt 4pt; }
+    .tag { font-size: 7.25pt; padding: 0.5pt 3.5pt; border: 0.4pt solid var(--rule); border-radius: 2pt; background: transparent; line-height: 1.25; white-space: nowrap; }
+
+    /* Experience — keep dates as inline meta, drop side column */
+    .roles { gap: 14pt; }
+    .role { display: block; break-inside: avoid; }
+    .role .meta { display: none; }
+    .role h3 { font-size: 8.75pt; font-weight: 600; margin: 0 0 4pt; line-height: 1.2; }
+    .role .title-line { font-size: 7.5pt; margin-bottom: 7pt; color: var(--ink-3); line-height: 1.25; }
+    .role .title-line .arrow { margin: 0 4pt; }
+    .role .lede { font-size: 8pt; margin: 0 0 8pt; max-width: none; line-height: 1.4; }
+    .role ul { gap: 4pt; margin: 0; padding: 0; }
+    .role li { font-size: 8pt; padding-left: 9pt; line-height: 1.4; max-width: none; break-inside: avoid; }
+    .role li::before { content: "›"; }
+    .role li code, .summary code { padding: 0 1pt; border: 0; background: transparent; font-size: 0.95em; }
+
+    /* Earlier — inline date label, no side column */
+    .earlier { display: block; }
+    .earlier > .meta { display: none; }
+    .earlier .summary-text { font-size: 8pt; margin: 0 0 5pt; max-width: none; line-height: 1.32; }
+    .earlier .summary-text::before { content: "2005 – 2018 · "; color: var(--ink-3); font-family: var(--mono); font-size: 7.5pt; }
+    .earlier-block { margin-top: 6pt; }
+    .earlier-block:first-of-type { margin-top: 3pt; }
+    .earlier-block-label { font-size: 6.75pt; margin-bottom: 2.5pt; }
+    .clients { grid-template-columns: 1fr; gap: 0; max-width: none; }
+    .client { grid-template-columns: 110pt 1fr; gap: 8pt; font-size: 7.5pt; padding: 2pt 0; border-top: 0.3pt dashed var(--rule); }
+    .client:first-child { border-top: 0.3pt solid var(--rule); }
+    .client .rl { font-size: 7.25pt; }
+    .client-tags { gap: 2pt 3pt; }
+
+    /* Education + Teaching — inline year prefix instead of meta column */
+    .stack { gap: 0; }
+    .item { display: block; padding: 2.5pt 0; border-top: 0.3pt dashed var(--rule); }
+    .item:first-child { border-top: 0; }
+    .item .meta { display: inline; font-size: 7.25pt; color: var(--ink-3); margin-right: 6pt; font-family: var(--mono); }
+    .item .meta br { display: none; }
+    .item h4 { font-size: 8.75pt; display: inline; margin-right: 4pt; }
+    .item p { font-size: 8pt; display: inline; color: var(--ink-3); }
+
+    a { color: var(--accent) !important; border-bottom: 0 !important; text-decoration: none !important; }
+    *, *::before, *::after { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <div class="topbar" role="banner">
+    <div class="left">
+      <span class="dot" aria-hidden="true"></span>
+      <code>~/ryan-johnson/resume.md</code>
+      <span class="meta" id="version-meta">v2026.05</span>
+    </div>
+    <div class="right">
+      <span class="meta" id="clock">Toronto</span>
+      <button class="theme-toggle" id="print-btn" aria-label="Print or save as PDF" title="Print or save as PDF">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M6 9V2h12v7"/>
+          <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/>
+          <rect x="6" y="14" width="12" height="8" rx="1"/>
+        </svg>
+        <span class="theme-toggle-label">print</span>
+      </button>
+      <button class="theme-toggle" id="theme-toggle" aria-label="Toggle theme" title="Toggle theme">
+        <svg class="ico-sun" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="4"/>
+          <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/>
+        </svg>
+        <svg class="ico-moon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+        </svg>
+        <span class="theme-toggle-label" id="theme-label">dark</span>
+      </button>
+    </div>
+  </div>
+
+  <header class="hero">
+    <div class="name-block">
+      <span class="role-chip reveal"><span class="sq" aria-hidden="true"></span>Hands-on engineering leader</span>
+      <h1 class="name reveal" style="transition-delay: 60ms">Ryan<br>Johnson<span class="caret" id="caret" aria-hidden="true">_</span></h1>
+      <p class="tagline reveal" style="transition-delay: 120ms">
+        <span class="k-line"><span class="k">$</span> whoami<br></span>
+        Director of Engineering at <a href="https://careguide.com">CareGuide</a>, leading <a href="https://nannylane.com">Nanny Lane</a> product engineering and DevOps across the org. Lately: building autonomous coding agents on Anthropic's Agent SDK.
+      </p>
+    </div>
+    <address class="contact reveal" style="transition-delay: 180ms">
+      <div class="row"><span class="label">location</span><span>Toronto, ON</span></div>
+      <div class="row"><span class="label">contact</span><a href="https://linkedin.com/in/ryandrewjohnson">reach out via LinkedIn →</a></div>
+      <div class="row"><span class="label">linkedin</span><a href="https://linkedin.com/in/ryandrewjohnson">/in/ryandrewjohnson</a></div>
+      <div class="row"><span class="label">site</span><a href="https://ryanjohnson.ca">ryanjohnson.ca</a></div>
+    </address>
+  </header>
+
+  <section class="sec" id="summary">
+    <div class="sec-head reveal">
+      <div class="num">§ 01 — summary</div>
+      <h2>Summary</h2>
+    </div>
+    <div class="summary-wrap reveal" style="transition-delay: 60ms">
+      <div class="summary-meta">/* mission */</div>
+      <p class="summary">
+        Twenty years building <span class="em">production web applications</span> — across consumer products, financial services, and digital agencies. Hands-on daily, leading from inside the codebase.
+      </p>
+    </div>
+  </section>
+
+  <section class="sec" id="skills">
+    <div class="sec-head reveal">
+      <div class="num">§ 02 — core technical skills</div>
+      <h2>Core Technical Skills</h2>
+    </div>
+    <div class="skills">
+      <div class="skill-row reveal">
+        <div class="cat">languages</div>
+        <div class="tags"><span class="tag">TypeScript</span><span class="tag">JavaScript</span><span class="tag">Ruby</span><span class="tag">SQL</span></div>
+      </div>
+      <div class="skill-row reveal" style="transition-delay: 40ms">
+        <div class="cat">frameworks</div>
+        <div class="tags"><span class="tag">React</span><span class="tag">Next.js</span><span class="tag">Node.js</span><span class="tag">Ruby on Rails</span><span class="tag">GraphQL</span><span class="tag">graphql-ruby</span><span class="tag">Apollo</span></div>
+      </div>
+      <div class="skill-row reveal" style="transition-delay: 80ms">
+        <div class="cat">infrastructure</div>
+        <div class="tags"><span class="tag">AWS</span><span class="tag">Kubernetes (EKS)</span><span class="tag">Terraform</span><span class="tag">ArgoCD</span><span class="tag">GitHub Actions</span><span class="tag">Cloudflare</span><span class="tag">Docker</span></div>
+      </div>
+      <div class="skill-row reveal" style="transition-delay: 120ms">
+        <div class="cat">data</div>
+        <div class="tags"><span class="tag">PostgreSQL</span><span class="tag">Elasticsearch</span><span class="tag">Redshift</span><span class="tag">Redis</span></div>
+      </div>
+      <div class="skill-row reveal" style="transition-delay: 160ms">
+        <div class="cat">tooling &amp; ai</div>
+        <div class="tags"><span class="tag">Stripe</span><span class="tag">Sentry</span><span class="tag">Claude Code</span><span class="tag">Cursor</span><span class="tag">Claude Agent SDK</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="experience">
+    <div class="sec-head reveal">
+      <div class="num">§ 03 — experience</div>
+      <h2>Experience</h2>
+    </div>
+    <div class="roles">
+
+      <div class="role reveal" style="transition-delay: 40ms">
+        <div class="meta">
+          <span class="dates">Jan 2022 – Present</span>
+          <span class="loc">Toronto, ON</span>
+          <span class="note">Promoted from Principal Engineer</span>
+        </div>
+        <div>
+          <h3>CareGuide</h3>
+          <div class="title-line">Director of Engineering<span class="arrow">·</span><span class="dates-inline">Jan 2022 – Present</span></div>
+          <p class="lede">Lead engineering for Nanny Lane (Next.js + Ruby on Rails + GraphQL) and own DevOps across all CareGuide consumer brands.</p>
+          <ul>
+            <li>Took ownership of all DevOps after a third-party vendor exited; ramped up on <code>Terraform</code> and <code>Kubernetes</code> in a week, then drove modernization across <b>12+ workspaces</b> — Terraform Cloud with PR-based plan/apply, ArgoCD GitOps, NGINX → ALB ingress migration, Cloudflare → Terraform import, and self-hosted Redshift (replacing a vendor-managed BI warehouse for significant annual savings).</li>
+            <li>Designed and led <b>PR-per-branch ephemeral staging environments</b> — every PR provisions an isolated namespace, Postgres database, Elasticsearch index, DNS, ALB ingress, and Cloudflare Zero Trust access — eliminating static-staging contention and unblocking AI-assisted parallel feature development.</li>
+            <li>Built <b>Agent Smith</b>, an autonomous coding agent system on the <code>Claude Agent SDK</code>; generic engine plus per-product adapters that integrate with the PR staging system to let agents validate their own work via the end-to-end test suite.</li>
+            <li>Led overhaul of Nanny Lane's <b>Stripe subscription stack</b> — unified payment flows, 3DS compliance, race-condition protection, orphaned-subscription prevention — and drove the business-model shift from free-tier to paid-required tiers via a 4-month controlled rollout.</li>
+            <li>Architected a custom <b>Elasticsearch indexing system</b> that scores fields by update cost, queuing cheap updates immediately and deferring expensive ones; separately, lifted mobile PageSpeed scores from the low 70s into the 90s and added <b>~30K Good URLs</b> in Google Search Console by overhauling Cloudflare caching for landing pages.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="role reveal" style="transition-delay: 40ms">
+        <div class="meta">
+          <span class="dates">Jun 2020 – Jan 2022</span>
+          <span class="loc">Toronto, ON</span>
+          <span class="note">Joined as contractor → full-time</span>
+        </div>
+        <div>
+          <h3>CareGuide</h3>
+          <div class="title-line">Principal Engineer<span class="arrow">·</span><span class="dates-inline">Jun 2020 – Jan 2022</span></div>
+          <ul>
+            <li>Built CareGuide's end-to-end <b>signup and onboarding flow</b> from scratch — multi-step Next.js wizard backed by Rails + GraphQL — covering user creation, location, services, plan selection, and payment (with Apple Pay).</li>
+            <li>Owned a major <code>graphql-ruby</code> gem upgrade (~37K-line diff) and the corresponding frontend binding updates — foundational platform work that touched every feature in the application.</li>
+            <li>Led a complete redesign of the <b>messaging/inbox system</b> — conversation states (favorite, archive, unread, interested), filters, real-time unread counts, phone-call integration, and optimistic UI — across both Next.js and Rails.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="role reveal" style="transition-delay: 40ms">
+        <div class="meta">
+          <span class="dates">Aug 2018 – Jun 2020</span>
+          <span class="loc">Toronto, ON</span>
+        </div>
+        <div>
+          <h3>Torstar Digital</h3>
+          <div class="title-line">Full Stack Engineer<span class="arrow">·</span><span class="dates-inline">Aug 2018 – Jun 2020</span></div>
+          <ul>
+            <li>Tech lead for a 4-person engineering team working on <b>thestar.com</b> (React, Node.js, Adobe Experience Manager); shared architect responsibilities with peer tech leads.</li>
+            <li>Built a <b>serverless application</b> end-to-end using AWS Lambda (Node.js), AppSync, and Aurora Serverless on the Serverless Framework.</li>
+            <li>Migrated a legacy application onto a modern stack of <code>Next.js</code>, <code>TypeScript</code>, and <code>Apollo GraphQL</code>.</li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="sec" id="earlier">
+    <div class="sec-head reveal">
+      <div class="num">§ 04 — earlier experience</div>
+      <h2>Earlier Experience</h2>
+    </div>
+    <div class="earlier reveal">
+      <div class="meta">
+        <span class="dates">2005 – 2018</span>
+        <span>13 years</span>
+      </div>
+      <div>
+        <p class="summary-text">Full-stack developer, tech lead, and consultant across financial services and digital agencies.</p>
+
+        <div class="earlier-block">
+          <div class="earlier-block-label">/* engagements */</div>
+          <div class="clients">
+            <div class="client"><span class="nm">Scotiabank iTrade</span><span class="rl">React / Redux / TypeScript onboarding</span></div>
+            <div class="client"><span class="nm">McKinsey &amp; Company MDL</span><span class="rl">Client-team MVP delivery, 16-week sprints</span></div>
+            <div class="client"><span class="nm">Quandl</span></div>
+            <div class="client"><span class="nm">Huge</span></div>
+            <div class="client"><span class="nm">Venzee</span></div>
+            <div class="client"><span class="nm">Nurun</span></div>
+          </div>
+        </div>
+
+        <div class="earlier-block">
+          <div class="earlier-block-label">/* return engagements at former employers */</div>
+          <div class="clients">
+            <div class="client"><span class="nm">TAXI</span><span class="rl">Associate Tech Director · returned as contractor</span></div>
+            <div class="client"><span class="nm">SapientNitro</span><span class="rl">Manager, Interactive Development · returned as contractor</span></div>
+          </div>
+        </div>
+
+        <div class="earlier-block">
+          <div class="earlier-block-label">/* notable clients across this period */</div>
+          <div class="client-tags"><span class="tag">Walmart Canada</span><span class="tag">Loblaw</span><span class="tag">Harley-Davidson</span><span class="tag">Four Seasons</span><span class="tag">Sportsnet</span><span class="tag">RBC</span><span class="tag">Telus</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="education">
+    <div class="sec-head reveal">
+      <div class="num">§ 05 — education</div>
+      <h2>Education</h2>
+    </div>
+    <div class="stack">
+      <div class="item reveal">
+        <div class="meta">2004 – 2005</div>
+        <div>
+          <h4>Sheridan College</h4>
+          <p>Postgraduate Certificate, Interactive Multimedia</p>
+        </div>
+      </div>
+      <div class="item reveal" style="transition-delay: 60ms">
+        <div class="meta">2001 – 2003</div>
+        <div>
+          <h4>Confederation College</h4>
+          <p>Multimedia Production</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="teaching">
+    <div class="sec-head reveal">
+      <div class="num">§ 06 — teaching &amp; side projects</div>
+      <h2>Teaching &amp; Side Projects</h2>
+    </div>
+    <div class="item reveal">
+      <div class="meta">online course<br>teaching</div>
+      <div>
+        <h4>React for Beginners</h4>
+        <p>Online course on React fundamentals — published on <a href="https://www.udemy.com/course/react-for-beginners-build-an-app-and-learn-the-fundamental/">Udemy</a> and <a href="https://www.skillshare.com/en/classes/react-for-beginners-build-an-app-and-learn-the-fundamentals/365381517">Skillshare</a>.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer class="foot">
+    <span>© 2026 Ryan Johnson — last updated May 2026</span>
+    <button class="print" id="print-btn-foot" title="Print or save as PDF">↧ print / save pdf</button>
+  </footer>
+
+</div>
+
+<script>
+(() => {
+  const root = document.documentElement;
+  // Mark JS as active so reveal CSS engages (fail-open: if this never runs, content stays visible).
+  root.classList.add('js-on');
+
+  // --- Theme ---
+  let stored = null;
+  try { stored = localStorage.getItem('theme'); } catch {}
+  const initialTheme = stored === 'dark' ? 'dark' : 'light';
+  root.setAttribute('data-theme', initialTheme);
+  const themeLabel = document.getElementById('theme-label');
+  const setLabel = t => themeLabel.textContent = t === 'dark' ? 'light' : 'dark';
+  setLabel(initialTheme);
+  document.getElementById('theme-toggle').addEventListener('click', () => {
+    const next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+    root.setAttribute('data-theme', next);
+    try { localStorage.setItem('theme', next); } catch {}
+    setLabel(next);
+  });
+
+  // --- Print ---
+  const print = () => window.print();
+  document.getElementById('print-btn').addEventListener('click', print);
+  document.getElementById('print-btn-foot').addEventListener('click', print);
+
+  // --- Live clock (Toronto) ---
+  const clock = document.getElementById('clock');
+  const tick = () => {
+    try {
+      const fmt = new Intl.DateTimeFormat('en-CA', {
+        timeZone: 'America/Toronto', hour: '2-digit', minute: '2-digit', hour12: false,
+      });
+      clock.textContent = `Toronto · ${fmt.format(new Date())} ET`;
+    } catch { clock.textContent = 'Toronto'; }
+  };
+  tick();
+  setInterval(tick, 30_000);
+
+  // --- Caret blink stop ---
+  const caret = document.getElementById('caret');
+  const stopCaret = () => caret.classList.add('stopped');
+  setTimeout(stopCaret, 5000);
+  ['scroll', 'pointerdown', 'keydown'].forEach(ev => {
+    addEventListener(ev, stopCaret, { once: true, passive: true });
+  });
+
+  // --- Reveal observer ---
+  const reveals = document.querySelectorAll('.reveal');
+  const revealAll = () => reveals.forEach(el => el.classList.add('in'));
+
+  if (typeof IntersectionObserver === 'undefined') {
+    revealAll();
+  } else {
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach(e => {
+        if (e.isIntersecting) {
+          e.target.classList.add('in');
+          io.unobserve(e.target);
+        }
+      });
+    }, { threshold: 0.05, rootMargin: '0px 0px -4% 0px' });
+    reveals.forEach(el => io.observe(el));
+    // Safety net: if anything is still hidden after 1.5s (e.g. IO never fired in a
+    // preview iframe), force-reveal it. The CSS transition still runs.
+    setTimeout(revealAll, 1500);
+  }
+})();
+</script>
+</body>
+</html>
