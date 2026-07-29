@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-<title>Ryan Johnson — Senior Engineer & Engineering Leader</title>
+<title>{{TITLE}}</title>
 <meta name="description" content="Senior full-stack engineer and engineering leader with 20+ years building production web applications." />
-
+{{ROBOTS}}
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231f4ed1'/%3E%3Crect x='8' y='22' width='16' height='3' fill='white'/%3E%3C/svg%3E" />
 
-<link rel="preload" href="fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin />
-<link rel="preload" href="fonts/jetbrains-mono-latin.woff2" as="font" type="font/woff2" crossorigin />
-<link rel="preload" href="fonts/source-serif-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="{{BASE}}fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="{{BASE}}fonts/jetbrains-mono-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="{{BASE}}fonts/source-serif-latin.woff2" as="font" type="font/woff2" crossorigin />
 
 <style>
   /* ---------- @font-face (self-hosted, latin + latin-ext, variable axis) ---------- */
@@ -19,7 +19,7 @@
     font-style: normal;
     font-weight: 100 900;
     font-display: swap;
-    src: url('fonts/inter-latin.woff2') format('woff2');
+    src: url('{{BASE}}fonts/inter-latin.woff2') format('woff2');
     unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
   }
   @font-face {
@@ -27,7 +27,7 @@
     font-style: normal;
     font-weight: 100 900;
     font-display: swap;
-    src: url('fonts/inter-latin-ext.woff2') format('woff2');
+    src: url('{{BASE}}fonts/inter-latin-ext.woff2') format('woff2');
     unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
   }
   @font-face {
@@ -35,7 +35,7 @@
     font-style: normal;
     font-weight: 100 800;
     font-display: swap;
-    src: url('fonts/jetbrains-mono-latin.woff2') format('woff2');
+    src: url('{{BASE}}fonts/jetbrains-mono-latin.woff2') format('woff2');
     unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
   }
   @font-face {
@@ -43,7 +43,7 @@
     font-style: normal;
     font-weight: 100 800;
     font-display: swap;
-    src: url('fonts/jetbrains-mono-latin-ext.woff2') format('woff2');
+    src: url('{{BASE}}fonts/jetbrains-mono-latin-ext.woff2') format('woff2');
     unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
   }
   @font-face {
@@ -51,7 +51,7 @@
     font-style: normal;
     font-weight: 200 900;
     font-display: swap;
-    src: url('fonts/source-serif-latin.woff2') format('woff2');
+    src: url('{{BASE}}fonts/source-serif-latin.woff2') format('woff2');
     unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
   }
   @font-face {
@@ -59,7 +59,7 @@
     font-style: normal;
     font-weight: 200 900;
     font-display: swap;
-    src: url('fonts/source-serif-latin-ext.woff2') format('woff2');
+    src: url('{{BASE}}fonts/source-serif-latin-ext.woff2') format('woff2');
     unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
   }
   @font-face {
@@ -67,7 +67,7 @@
     font-style: italic;
     font-weight: 200 900;
     font-display: swap;
-    src: url('fonts/source-serif-italic-latin.woff2') format('woff2');
+    src: url('{{BASE}}fonts/source-serif-italic-latin.woff2') format('woff2');
     unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
   }
   @font-face {
@@ -75,7 +75,7 @@
     font-style: italic;
     font-weight: 200 900;
     font-display: swap;
-    src: url('fonts/source-serif-italic-latin-ext.woff2') format('woff2');
+    src: url('{{BASE}}fonts/source-serif-italic-latin-ext.woff2') format('woff2');
     unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
   }
 
@@ -535,7 +535,7 @@
   }
 
   /* ---------- Print: single-page Letter ---------- */
-  @page { size: letter; margin: 0.4in 0.45in 0.35in 0.45in; }
+  @page { size: letter; margin: 0.32in 0.45in 0.28in 0.45in; }
 
   @media print {
     :root {
@@ -549,9 +549,10 @@
       --accent-soft: #e6ecf7;
     }
     html, body { background: #fff !important; color: var(--ink) !important; }
-    body { font-size: 8.4pt; line-height: 1.3; }
+    body { font-size: 7.8pt; line-height: 1.25; }
 
-    .page { max-width: none; margin: 0; padding: 0; }
+    /* Chrome-only proportional scale: the last few % needed to guarantee one page */
+    .page { max-width: none; margin: 0; padding: 0; zoom: 0.91; }
     .topbar, .foot { display: none !important; }
     .reveal { opacity: 1 !important; transform: none !important; transition: none !important; }
 
@@ -562,70 +563,70 @@
     header.hero {
       grid-template-columns: 1.5fr 1fr;
       gap: 14pt;
-      padding-bottom: 5pt;
-      margin-bottom: 7pt;
+      padding-bottom: 4pt;
+      margin-bottom: 5pt;
       align-items: end;
       border-bottom: 0.5pt solid var(--rule);
     }
     .name-block .role-chip { display: none; }
-    h1.name { font-size: 22pt; line-height: 1; margin: 0 0 3pt; letter-spacing: -0.01em; white-space: nowrap; }
+    h1.name { font-size: 20pt; line-height: 1; margin: 0 0 3pt; letter-spacing: -0.01em; white-space: nowrap; }
     h1.name br { display: none; }
     h1.name .caret { display: none; }
-    .tagline { font-size: 8pt; line-height: 1.32; max-width: none; }
+    .tagline { font-size: 7.5pt; line-height: 1.3; max-width: none; }
     .tagline .k { display: none; }
     .tagline .k-line { display: none; }
-    .contact { font-size: 7.5pt; line-height: 1.4; gap: 0; }
-    .contact .row { grid-template-columns: 48pt 1fr; gap: 6pt; }
+    .contact { font-size: 7pt; line-height: 1.35; gap: 0; }
+    .contact .row { grid-template-columns: 44pt 1fr; gap: 6pt; }
 
-    /* Section frame — tight but with breathing room */
-    section.sec { padding: 16pt 0 11pt; border-bottom: 0.4pt solid var(--rule); break-inside: avoid; }
+    /* Section frame — tight; sections flow rather than force page jumps */
+    section.sec { padding: 6pt 0 4.5pt; border-bottom: 0.4pt solid var(--rule); }
     section.sec:last-of-type { border-bottom: 0; }
-    .sec-head { display: block; margin-bottom: 11pt; }
+    .sec-head { display: block; margin-bottom: 4pt; break-after: avoid; }
     .sec-head .num { display: none; }
-    .sec-head h2 { font-size: 11pt; font-weight: 600; line-height: 1.1; margin: 0; }
+    .sec-head h2 { font-size: 9.5pt; font-weight: 600; line-height: 1.1; margin: 0; }
 
     /* Skills — no meta column in print */
     .skills { gap: 0; }
-    .skill-row { grid-template-columns: 90pt 1fr; gap: 10pt; padding: 5pt 0; border-top: 0.3pt dashed var(--rule); align-items: baseline; }
-    .skill-row .cat { font-size: 7.25pt; white-space: nowrap; }
-    .tags { gap: 3pt 4pt; }
-    .tag { font-size: 7.25pt; padding: 0.5pt 3.5pt; border: 0.4pt solid var(--rule); border-radius: 2pt; background: transparent; line-height: 1.25; white-space: nowrap; }
+    .skill-row { grid-template-columns: 84pt 1fr; gap: 8pt; padding: 2.5pt 0; border-top: 0.3pt dashed var(--rule); align-items: baseline; }
+    .skill-row .cat { font-size: 6.75pt; white-space: nowrap; }
+    .tags { gap: 2pt 3pt; }
+    .tag { font-size: 6.75pt; padding: 0 3pt; border: 0.4pt solid var(--rule); border-radius: 2pt; background: transparent; line-height: 1.3; white-space: nowrap; }
 
     /* Experience — keep dates as inline meta, drop side column */
-    .roles { gap: 14pt; }
-    .role { display: block; break-inside: avoid; }
+    .roles { gap: 6pt; }
+    .role { display: block; }
     .role .meta { display: none; }
-    .role h3 { font-size: 8.75pt; font-weight: 600; margin: 0 0 4pt; line-height: 1.2; }
-    .role .title-line { font-size: 7.5pt; margin-bottom: 7pt; color: var(--ink-3); line-height: 1.25; }
+    .role h3 { font-size: 8.25pt; font-weight: 600; margin: 0 0 2pt; line-height: 1.2; break-after: avoid; }
+    .role .title-line { font-size: 7pt; margin-bottom: 4pt; color: var(--ink-3); line-height: 1.25; break-after: avoid; }
     .role .title-line .arrow { margin: 0 4pt; }
-    .role .lede { font-size: 8pt; margin: 0 0 8pt; max-width: none; line-height: 1.4; }
-    .role ul { gap: 4pt; margin: 0; padding: 0; }
-    .role li { font-size: 8pt; padding-left: 9pt; line-height: 1.4; max-width: none; break-inside: avoid; }
+    .role .lede { font-size: 7.5pt; margin: 0 0 4pt; max-width: none; line-height: 1.3; }
+    .role ul { gap: 2pt; margin: 0; padding: 0; }
+    .role li { font-size: 7.4pt; padding-left: 8pt; line-height: 1.27; max-width: none; break-inside: avoid; }
     .role li::before { content: "›"; }
     .role li code, .summary code { padding: 0 1pt; border: 0; background: transparent; font-size: 0.95em; }
 
     /* Earlier — inline date label, no side column */
     .earlier { display: block; }
     .earlier > .meta { display: none; }
-    .earlier .summary-text { font-size: 8pt; margin: 0 0 5pt; max-width: none; line-height: 1.32; }
-    .earlier .summary-text::before { content: "2005 – 2018 · "; color: var(--ink-3); font-family: var(--mono); font-size: 7.5pt; }
-    .earlier-block { margin-top: 6pt; }
-    .earlier-block:first-of-type { margin-top: 3pt; }
-    .earlier-block-label { font-size: 6.75pt; margin-bottom: 2.5pt; }
+    .earlier .summary-text { font-size: 7.5pt; margin: 0 0 3pt; max-width: none; line-height: 1.3; }
+    .earlier .summary-text::before { content: "2005 – 2018 · "; color: var(--ink-3); font-family: var(--mono); font-size: 7pt; }
+    .earlier-block { margin-top: 3.5pt; }
+    .earlier-block:first-of-type { margin-top: 2pt; }
+    .earlier-block-label { font-size: 6.5pt; margin-bottom: 1.5pt; }
     .clients { grid-template-columns: 1fr; gap: 0; max-width: none; }
-    .client { grid-template-columns: 110pt 1fr; gap: 8pt; font-size: 7.5pt; padding: 2pt 0; border-top: 0.3pt dashed var(--rule); }
+    .client { grid-template-columns: 104pt 1fr; gap: 8pt; font-size: 7pt; padding: 1pt 0; border-top: 0.3pt dashed var(--rule); }
     .client:first-child { border-top: 0.3pt solid var(--rule); }
-    .client .rl { font-size: 7.25pt; }
-    .client-tags { gap: 2pt 3pt; }
+    .client .rl { font-size: 6.75pt; }
+    .client-tags { gap: 1.5pt 2.5pt; }
 
     /* Education + Teaching — inline year prefix instead of meta column */
     .stack { gap: 0; }
-    .item { display: block; padding: 2.5pt 0; border-top: 0.3pt dashed var(--rule); }
+    .item { display: block; padding: 1pt 0; border-top: 0.3pt dashed var(--rule); }
     .item:first-child { border-top: 0; }
-    .item .meta { display: inline; font-size: 7.25pt; color: var(--ink-3); margin-right: 6pt; font-family: var(--mono); }
+    .item .meta { display: inline; font-size: 6.75pt; color: var(--ink-3); margin-right: 5pt; font-family: var(--mono); }
     .item .meta br { display: none; }
-    .item h4 { font-size: 8.75pt; display: inline; margin-right: 4pt; }
-    .item p { font-size: 8pt; display: inline; color: var(--ink-3); }
+    .item h4 { font-size: 8pt; display: inline; margin-right: 4pt; }
+    .item p { font-size: 7.5pt; display: inline; color: var(--ink-3); }
 
     a { color: var(--accent) !important; border-bottom: 0 !important; text-decoration: none !important; }
     *, *::before, *::after { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
@@ -639,7 +640,7 @@
     <div class="left">
       <span class="dot" aria-hidden="true"></span>
       <code>~/ryan-johnson/resume.md</code>
-      <span class="meta" id="version-meta">v2026.05</span>
+      <span class="meta" id="version-meta">{{VERSION}}</span>
     </div>
     <div class="right">
       <span class="meta" id="clock">Toronto</span>
@@ -666,18 +667,15 @@
 
   <header class="hero">
     <div class="name-block">
-      <span class="role-chip reveal"><span class="sq" aria-hidden="true"></span>Hands-on engineering leader</span>
-      <h1 class="name reveal" style="transition-delay: 60ms">Ryan<br>Johnson<span class="caret" id="caret" aria-hidden="true">_</span></h1>
+      <span class="role-chip reveal"><span class="sq" aria-hidden="true"></span>{{CHIP}}</span>
+      <h1 class="name reveal" style="transition-delay: 60ms">Ryan<br> Johnson<span class="caret" id="caret" aria-hidden="true">_</span></h1>
       <p class="tagline reveal" style="transition-delay: 120ms">
         <span class="k-line"><span class="k">$</span> whoami<br></span>
-        Director of Engineering at <a href="https://careguide.com">CareGuide</a>, leading <a href="https://nannylane.com">Nanny Lane</a> product engineering and DevOps across the org. Lately: building autonomous coding agents on Anthropic's Agent SDK.
+        {{TAGLINE}}
       </p>
     </div>
     <address class="contact reveal" style="transition-delay: 180ms">
-      <div class="row"><span class="label">location</span><span>Toronto, ON</span></div>
-      <div class="row"><span class="label">contact</span><a href="https://linkedin.com/in/ryandrewjohnson">reach out via LinkedIn →</a></div>
-      <div class="row"><span class="label">linkedin</span><a href="https://linkedin.com/in/ryandrewjohnson">/in/ryandrewjohnson</a></div>
-      <div class="row"><span class="label">site</span><a href="https://ryanjohnson.ca">ryanjohnson.ca</a></div>
+{{CONTACT_ROWS}}
     </address>
   </header>
 
@@ -689,7 +687,7 @@
     <div class="summary-wrap reveal" style="transition-delay: 60ms">
       <div class="summary-meta">/* mission */</div>
       <p class="summary">
-        Twenty years building <span class="em">production web applications</span> — across consumer products, financial services, and digital agencies. Hands-on daily, leading from inside the codebase.
+        {{SUMMARY}}
       </p>
     </div>
   </section>
@@ -700,26 +698,7 @@
       <h2>Core Technical Skills</h2>
     </div>
     <div class="skills">
-      <div class="skill-row reveal">
-        <div class="cat">languages</div>
-        <div class="tags"><span class="tag">TypeScript</span><span class="tag">JavaScript</span><span class="tag">Ruby</span><span class="tag">SQL</span></div>
-      </div>
-      <div class="skill-row reveal" style="transition-delay: 40ms">
-        <div class="cat">frameworks</div>
-        <div class="tags"><span class="tag">React</span><span class="tag">Next.js</span><span class="tag">Node.js</span><span class="tag">Ruby on Rails</span><span class="tag">GraphQL</span><span class="tag">graphql-ruby</span><span class="tag">Apollo</span></div>
-      </div>
-      <div class="skill-row reveal" style="transition-delay: 80ms">
-        <div class="cat">infrastructure</div>
-        <div class="tags"><span class="tag">AWS</span><span class="tag">Kubernetes (EKS)</span><span class="tag">Terraform</span><span class="tag">ArgoCD</span><span class="tag">GitHub Actions</span><span class="tag">Cloudflare</span><span class="tag">Docker</span></div>
-      </div>
-      <div class="skill-row reveal" style="transition-delay: 120ms">
-        <div class="cat">data</div>
-        <div class="tags"><span class="tag">PostgreSQL</span><span class="tag">Elasticsearch</span><span class="tag">Redshift</span><span class="tag">Redis</span></div>
-      </div>
-      <div class="skill-row reveal" style="transition-delay: 160ms">
-        <div class="cat">tooling &amp; ai</div>
-        <div class="tags"><span class="tag">Stripe</span><span class="tag">Sentry</span><span class="tag">Claude Code</span><span class="tag">Cursor</span><span class="tag">Claude Agent SDK</span></div>
-      </div>
+{{SKILL_ROWS}}
     </div>
   </section>
 
@@ -729,60 +708,7 @@
       <h2>Experience</h2>
     </div>
     <div class="roles">
-
-      <div class="role reveal" style="transition-delay: 40ms">
-        <div class="meta">
-          <span class="dates">Jan 2022 – Present</span>
-          <span class="loc">Toronto, ON</span>
-          <span class="note">Promoted from Principal Engineer</span>
-        </div>
-        <div>
-          <h3>CareGuide</h3>
-          <div class="title-line">Director of Engineering<span class="arrow">·</span><span class="dates-inline">Jan 2022 – Present</span></div>
-          <p class="lede">Lead engineering for Nanny Lane (Next.js + Ruby on Rails + GraphQL) and own DevOps across all CareGuide consumer brands.</p>
-          <ul>
-            <li>Took ownership of all DevOps after a third-party vendor exited; ramped up on <code>Terraform</code> and <code>Kubernetes</code> in a week, then drove modernization across <b>12+ workspaces</b> — Terraform Cloud with PR-based plan/apply, ArgoCD GitOps, NGINX → ALB ingress migration, Cloudflare → Terraform import, and self-hosted Redshift (replacing a vendor-managed BI warehouse for significant annual savings).</li>
-            <li>Designed and led <b>PR-per-branch ephemeral staging environments</b> — every PR provisions an isolated namespace, Postgres database, Elasticsearch index, DNS, ALB ingress, and Cloudflare Zero Trust access — eliminating static-staging contention and unblocking AI-assisted parallel feature development.</li>
-            <li>Built <b>Agent Smith</b>, an autonomous coding agent system on the <code>Claude Agent SDK</code>; generic engine plus per-product adapters that integrate with the PR staging system to let agents validate their own work via the end-to-end test suite.</li>
-            <li>Led overhaul of Nanny Lane's <b>Stripe subscription stack</b> — unified payment flows, 3DS compliance, race-condition protection, orphaned-subscription prevention — and drove the business-model shift from free-tier to paid-required tiers via a 4-month controlled rollout.</li>
-            <li>Architected a custom <b>Elasticsearch indexing system</b> that scores fields by update cost, queuing cheap updates immediately and deferring expensive ones; separately, lifted mobile PageSpeed scores from the low 70s into the 90s and added <b>~30K Good URLs</b> in Google Search Console by overhauling Cloudflare caching for landing pages.</li>
-          </ul>
-        </div>
-      </div>
-
-      <div class="role reveal" style="transition-delay: 40ms">
-        <div class="meta">
-          <span class="dates">Jun 2020 – Jan 2022</span>
-          <span class="loc">Toronto, ON</span>
-          <span class="note">Joined as contractor → full-time</span>
-        </div>
-        <div>
-          <h3>CareGuide</h3>
-          <div class="title-line">Principal Engineer<span class="arrow">·</span><span class="dates-inline">Jun 2020 – Jan 2022</span></div>
-          <ul>
-            <li>Built CareGuide's end-to-end <b>signup and onboarding flow</b> from scratch — multi-step Next.js wizard backed by Rails + GraphQL — covering user creation, location, services, plan selection, and payment (with Apple Pay).</li>
-            <li>Owned a major <code>graphql-ruby</code> gem upgrade (~37K-line diff) and the corresponding frontend binding updates — foundational platform work that touched every feature in the application.</li>
-            <li>Led a complete redesign of the <b>messaging/inbox system</b> — conversation states (favorite, archive, unread, interested), filters, real-time unread counts, phone-call integration, and optimistic UI — across both Next.js and Rails.</li>
-          </ul>
-        </div>
-      </div>
-
-      <div class="role reveal" style="transition-delay: 40ms">
-        <div class="meta">
-          <span class="dates">Aug 2018 – Jun 2020</span>
-          <span class="loc">Toronto, ON</span>
-        </div>
-        <div>
-          <h3>Torstar Digital</h3>
-          <div class="title-line">Full Stack Engineer<span class="arrow">·</span><span class="dates-inline">Aug 2018 – Jun 2020</span></div>
-          <ul>
-            <li>Tech lead for a 4-person engineering team working on <b>thestar.com</b> (React, Node.js, Adobe Experience Manager); shared architect responsibilities with peer tech leads.</li>
-            <li>Built a <b>serverless application</b> end-to-end using AWS Lambda (Node.js), AppSync, and Aurora Serverless on the Serverless Framework.</li>
-            <li>Migrated a legacy application onto a modern stack of <code>Next.js</code>, <code>TypeScript</code>, and <code>Apollo GraphQL</code>.</li>
-          </ul>
-        </div>
-      </div>
-
+{{ROLES}}
     </div>
   </section>
 
@@ -791,40 +717,7 @@
       <div class="num">§ 04 — earlier experience</div>
       <h2>Earlier Experience</h2>
     </div>
-    <div class="earlier reveal">
-      <div class="meta">
-        <span class="dates">2005 – 2018</span>
-        <span>13 years</span>
-      </div>
-      <div>
-        <p class="summary-text">Full-stack developer, tech lead, and consultant across financial services and digital agencies.</p>
-
-        <div class="earlier-block">
-          <div class="earlier-block-label">/* engagements */</div>
-          <div class="clients">
-            <div class="client"><span class="nm">Scotiabank iTrade</span><span class="rl">React / Redux / TypeScript onboarding</span></div>
-            <div class="client"><span class="nm">McKinsey &amp; Company MDL</span><span class="rl">Client-team MVP delivery, 16-week sprints</span></div>
-            <div class="client"><span class="nm">Quandl</span></div>
-            <div class="client"><span class="nm">Huge</span></div>
-            <div class="client"><span class="nm">Venzee</span></div>
-            <div class="client"><span class="nm">Nurun</span></div>
-          </div>
-        </div>
-
-        <div class="earlier-block">
-          <div class="earlier-block-label">/* return engagements at former employers */</div>
-          <div class="clients">
-            <div class="client"><span class="nm">TAXI</span><span class="rl">Associate Tech Director · returned as contractor</span></div>
-            <div class="client"><span class="nm">SapientNitro</span><span class="rl">Manager, Interactive Development · returned as contractor</span></div>
-          </div>
-        </div>
-
-        <div class="earlier-block">
-          <div class="earlier-block-label">/* notable clients across this period */</div>
-          <div class="client-tags"><span class="tag">Walmart Canada</span><span class="tag">Loblaw</span><span class="tag">Harley-Davidson</span><span class="tag">Four Seasons</span><span class="tag">Sportsnet</span><span class="tag">RBC</span><span class="tag">Telus</span></div>
-        </div>
-      </div>
-    </div>
+{{EARLIER}}
   </section>
 
   <section class="sec" id="education">
@@ -833,20 +726,7 @@
       <h2>Education</h2>
     </div>
     <div class="stack">
-      <div class="item reveal">
-        <div class="meta">2004 – 2005</div>
-        <div>
-          <h4>Sheridan College</h4>
-          <p>Postgraduate Certificate, Interactive Multimedia</p>
-        </div>
-      </div>
-      <div class="item reveal" style="transition-delay: 60ms">
-        <div class="meta">2001 – 2003</div>
-        <div>
-          <h4>Confederation College</h4>
-          <p>Multimedia Production</p>
-        </div>
-      </div>
+{{EDUCATION_ITEMS}}
     </div>
   </section>
 
@@ -855,17 +735,11 @@
       <div class="num">§ 06 — teaching &amp; side projects</div>
       <h2>Teaching &amp; Side Projects</h2>
     </div>
-    <div class="item reveal">
-      <div class="meta">online course<br>teaching</div>
-      <div>
-        <h4>React for Beginners</h4>
-        <p>Online course on React fundamentals — published on <a href="https://www.udemy.com/course/react-for-beginners-build-an-app-and-learn-the-fundamental/">Udemy</a> and <a href="https://www.skillshare.com/en/classes/react-for-beginners-build-an-app-and-learn-the-fundamentals/365381517">Skillshare</a>.</p>
-      </div>
-    </div>
+{{TEACHING_ITEM}}
   </section>
 
   <footer class="foot">
-    <span>© 2026 Ryan Johnson — last updated May 2026</span>
+    <span>© {{YEAR}} Ryan Johnson — last updated {{UPDATED}}</span>
     <button class="print" id="print-btn-foot" title="Print or save as PDF">↧ print / save pdf</button>
   </footer>
 

@@ -1,11 +1,13 @@
 {
   "name": "resume",
-  "version": "2.0.0",
-  "description": "Ryan Johnson resume — static site",
+  "version": "2.1.0",
+  "description": "Ryan Johnson resume — static site with leadership and IC variants",
   "private": true,
   "author": "Ryan Johnson <ryan@shakainteractive.com> (http://shakainteractive.com/)",
   "license": "MIT",
   "scripts": {
-    "dev": "npx serve ."
+    "build": "node build.js",
+    "dev": "node build.js && npx serve dist",
+    "deploy": "node build.js && bash deploy.sh"
   }
 }
