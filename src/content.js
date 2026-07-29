@@ -62,19 +62,7 @@ const shared = {
   earlier: {
     dates: "2005 – 2018",
     span: "13 years",
-    engagements: [
-      { nm: "Scotiabank iTrade", rl: "React / Redux / TypeScript onboarding" },
-      { nm: "McKinsey &amp; Company MDL", rl: "Client-team MVP delivery, 16-week sprints" },
-      { nm: "Quandl", rl: "" },
-      { nm: "Huge", rl: "" },
-      { nm: "Venzee", rl: "" },
-      { nm: "Nurun", rl: "" },
-    ],
-    returnContracts: [
-      { nm: "TAXI", rl: "Associate Tech Director · returned as contractor" },
-      { nm: "SapientNitro", rl: "Manager, Interactive Development · returned as contractor" },
-    ],
-    notableClients: ["Walmart Canada", "Loblaw", "Harley-Davidson", "Four Seasons", "Sportsnet", "RBC", "Telus"],
+    summary: `Full-stack developer, tech lead, and consultant across financial services and digital agencies, including Scotiabank iTrade (React/Redux/TypeScript onboarding), McKinsey &amp; Company, Quandl, and Huge. Held earlier leadership roles at TAXI (Associate Tech Director) and SapientNitro (Manager, Interactive Development); both later brought me back as a contractor. Clients included Walmart Canada, Loblaw, Harley-Davidson, Four Seasons, RBC, and Telus.`,
   },
 
   education: [
@@ -106,8 +94,6 @@ const variants = {
         `Architected a custom <b>Elasticsearch indexing system</b> that scores fields by update cost, queuing cheap updates immediately and deferring expensive ones; separately, lifted mobile PageSpeed scores from the low 70s into the 90s and added <b>~30K Good URLs</b> in Google Search Console by overhauling Cloudflare caching for landing pages.`,
       ],
     },
-    earlierMode: "full",
-    earlierSummary: `Full-stack developer, tech lead, and consultant across financial services and digital agencies.`,
   },
 
   ic: {
@@ -127,8 +113,6 @@ const variants = {
         `Alongside the IC work above: I lead Nanny Lane's engineering team and set its technical direction.`,
       ],
     },
-    earlierMode: "compact",
-    earlierSummary: `Full-stack developer and tech lead across financial services and digital agencies, including Scotiabank iTrade (React/Redux/TypeScript onboarding), McKinsey &amp; Company, TAXI, SapientNitro, and Huge. Clients included Walmart Canada, Loblaw, Harley-Davidson, and Four Seasons.`,
   },
 };
 

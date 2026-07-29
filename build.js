@@ -82,55 +82,15 @@ ${lis}
       </div>`;
 }
 
-function clientRows(list) {
-  return list
-    .map((c) => {
-      const rl = c.rl ? `<span class="rl">${c.rl}</span>` : "";
-      return `            <div class="client"><span class="nm">${c.nm}</span>${rl}</div>`;
-    })
-    .join("\n");
-}
-
-function earlierHtml(variant) {
-  const e = shared.earlier;
-  const head = `    <div class="earlier reveal">
+const earlierHtml = `    <div class="earlier reveal">
       <div class="meta">
-        <span class="dates">${e.dates}</span>
-        <span>${e.span}</span>
+        <span class="dates">${shared.earlier.dates}</span>
+        <span>${shared.earlier.span}</span>
       </div>
       <div>
-        <p class="summary-text">${variant.earlierSummary}</p>`;
-
-  if (variant.earlierMode === "compact") {
-    return `${head}
+        <p class="summary-text">${shared.earlier.summary}</p>
       </div>
     </div>`;
-  }
-
-  const tags = e.notableClients.map((n) => `<span class="tag">${n}</span>`).join("");
-  return `${head}
-
-        <div class="earlier-block">
-          <div class="earlier-block-label">/* engagements */</div>
-          <div class="clients">
-${clientRows(e.engagements)}
-          </div>
-        </div>
-
-        <div class="earlier-block">
-          <div class="earlier-block-label">/* return engagements at former employers */</div>
-          <div class="clients">
-${clientRows(e.returnContracts)}
-          </div>
-        </div>
-
-        <div class="earlier-block">
-          <div class="earlier-block-label">/* notable clients across this period */</div>
-          <div class="client-tags">${tags}</div>
-        </div>
-      </div>
-    </div>`;
-}
 
 const educationItems = shared.education
   .map((ed, i) => {
@@ -178,7 +138,7 @@ function renderVariant(variant, { base, robots }) {
     SUMMARY: shared.summary,
     SKILL_ROWS: skillRows,
     ROLES: roles,
-    EARLIER: earlierHtml(variant),
+    EARLIER: earlierHtml,
     EDUCATION_ITEMS: educationItems,
     TEACHING_ITEM: teachingItem,
   });
