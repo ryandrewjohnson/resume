@@ -124,7 +124,7 @@ const variants = {
         `Took ownership of all DevOps after a third-party vendor exited: ramped on <code>Terraform</code> and <code>Kubernetes</code> in a week, then personally modernized <b>12+ workspaces</b> (Terraform Cloud with PR-based plan/apply, ArgoCD GitOps, NGINX to ALB ingress migration, Cloudflare imported into Terraform, self-hosted Redshift replacing a vendor-managed BI warehouse for significant annual savings).`,
         `Rebuilt Nanny Lane's <b>Stripe subscription stack</b> (unified payment flows, 3DS compliance, race-condition protection, orphaned-subscription prevention) and implemented the entitlements refactor behind our free-to-paid business model shift: access driven by features attached to Stripe products rather than isPlus-style checks, rolled out over a 4-month controlled experiment.`,
         `Architected and implemented a custom <b>Elasticsearch indexing system</b> that scores fields by update cost, applying cheap updates immediately and deferring expensive ones. Separately, overhauled Cloudflare caching for landing pages, lifting mobile PageSpeed from the low 70s into the 90s and adding <b>~30K Good URLs</b> in Google Search Console.`,
-        `Alongside the IC work above: I lead Nanny Lane's 5–9 person engineering team and set its technical direction.`,
+        `Alongside the IC work above: I lead Nanny Lane's engineering team and set its technical direction.`,
       ],
     },
     earlierMode: "compact",
