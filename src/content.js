@@ -115,7 +115,7 @@ const variants = {
     pageTitle: "Ryan Johnson — Senior Software Engineer",
     pdfName: "Ryan_Johnson_Senior_Engineer.pdf",
     chip: "Hands-on senior engineer",
-    tagline: `Hands-on engineer at <a href="https://careguide.com">CareGuide</a>: I build <a href="https://nannylane.com">Nanny Lane</a>'s product in TypeScript and Ruby, own our AWS/Kubernetes platform end to end, and lately build autonomous coding agents on Anthropic's Agent SDK. I hold a Director title but have stayed deliberately hands-on, and I'm looking for senior IC roles where building is the job.`,
+    tagline: `Hands-on engineer at <a href="https://careguide.com">CareGuide</a>: I ship <a href="https://nannylane.com">Nanny Lane</a> features in TypeScript and Ruby, own our AWS/Kubernetes platform end to end, and lately build autonomous coding agents on Anthropic's Agent SDK. I hold a Director title but have stayed deliberately hands-on, and I'm looking for senior IC roles where building is the job.`,
     director: {
       lede: `Product engineer and platform owner for Nanny Lane (Next.js + Ruby on Rails + GraphQL); I also own DevOps across all CareGuide consumer brands and ship production code weekly.`,
       bullets: [
