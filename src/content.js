@@ -4,9 +4,6 @@
 // from all public resume content; do not add it.
 
 const shared = {
-  description:
-    "Senior full-stack engineer and engineering leader with 20+ years building production web applications.",
-
   contact: [
     { label: "location", html: `<span>Toronto, ON</span>` },
     { label: "contact", html: `<a href="https://linkedin.com/in/ryandrewjohnson">reach out via LinkedIn →</a>` },
@@ -80,7 +77,8 @@ const shared = {
 const variants = {
   leadership: {
     slug: "leadership",
-    pageTitle: "Ryan Johnson — Senior Engineer & Engineering Leader",
+    pageTitle: "Ryan Johnson — Hands-On Engineering Leader",
+    description: "Hands-on engineering leader with 20+ years building production web applications.",
     pdfName: "Ryan_Johnson_Engineering_Leader.pdf",
     chip: "Hands-on engineering leader",
     tagline: `Director of Engineering at <a href="https://careguide.com">CareGuide</a>, leading <a href="https://nannylane.com">Nanny Lane</a> product engineering and DevOps across the org. Lately: building autonomous coding agents on Anthropic's Agent SDK.`,
@@ -99,6 +97,7 @@ const variants = {
   ic: {
     slug: "ic",
     pageTitle: "Ryan Johnson — Senior Software Engineer",
+    description: "Senior full-stack software engineer with 20+ years building production web applications.",
     pdfName: "Ryan_Johnson_Senior_Engineer.pdf",
     chip: "Hands-on senior engineer",
     tagline: `Hands-on engineer at <a href="https://careguide.com">CareGuide</a>: I ship <a href="https://nannylane.com">Nanny Lane</a> features in TypeScript and Ruby, own our AWS/Kubernetes platform end to end, and lately build autonomous coding agents on Anthropic's Agent SDK. I hold a Director title but have stayed deliberately hands-on, and I'm looking for senior IC roles where building is the job.`,

@@ -127,6 +127,7 @@ function renderVariant(variant, { base, robots }) {
 
   return fill(template, {
     TITLE: variant.pageTitle,
+    DESCRIPTION: variant.description,
     ROBOTS: robots ? `<meta name="robots" content="noindex, nofollow" />` : "",
     BASE: base,
     VERSION: version,
