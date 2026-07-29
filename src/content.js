@@ -70,7 +70,7 @@ const shared = {
   teaching: {
     meta: `online course<br> teaching`,
     title: "React for Beginners",
-    detail: `Online course on React fundamentals, published on <a href="https://www.udemy.com/course/react-for-beginners-build-an-app-and-learn-the-fundamental/">Udemy</a> and <a href="https://www.skillshare.com/en/classes/react-for-beginners-build-an-app-and-learn-the-fundamentals/365381517">Skillshare</a>.`,
+    detail: `Online course on React fundamentals, published on <a href="https://www.udemy.com/course/react-for-beginners-build-an-app-and-learn-the-fundamental/" data-print="udemy.com">Udemy</a> and <a href="https://www.skillshare.com/en/classes/react-for-beginners-build-an-app-and-learn-the-fundamentals/365381517" data-print="skillshare.com">Skillshare</a>.`,
   },
 };
 
