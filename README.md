@@ -66,7 +66,7 @@ Builds, then uploads `dist/index.html` + fonts to the S3 bucket behind the Cloud
 
 ## PDFs
 
-Both PDFs are regenerated on every build via the print stylesheet (single-page US Letter):
+Both PDFs are regenerated on every build via the print stylesheet (US Letter, two pages at comfortable type):
 
 - `dist/Ryan_Johnson_Engineering_Leader.pdf`
 - `dist/Ryan_Johnson_Senior_Engineer.pdf`
